@@ -9,8 +9,8 @@
 
 *To get details of a specific bird*
    * Endpoint: getBirdDetails/:id
-   This takes a path parameter and used to fetch the details of the bird with that id
+   * This takes a path parameter and used to fetch the details of the bird with that id
 
 *To delete a bird*
    * Endpoint: deleteBird/:id
-   This takes a path parameter (id), uniquely identifies a bird and deletes that particular bird
+   * This takes a path parameter (id), uniquely identifies a bird and deletes that particular bird
